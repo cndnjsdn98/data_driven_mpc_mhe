@@ -1,5 +1,5 @@
-# Hybrid-MPC-MHE
-Hybrid Model driven MPC & MHE
+# Data-Driven-MPC-MHE
+Data-driven MPC & MHE
 
 export PYTHONPATH=$PWD/:$PYTHONPATH
 
